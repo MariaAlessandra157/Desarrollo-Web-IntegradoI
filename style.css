@@ -166,3 +166,52 @@ h2 {
     background-color: #1a252f;
     transform: scale(1.05); /* Se agranda un poquito */
 }
+
+/* --- DISEÑO RESPONSIVO (Para celulares y tablets) --- */
+@media (max-width: 768px) {
+    /* 1. Ajustamos el encabezado para que no choque con el botón de opinión */
+    header {
+        margin-top: 80px; /* Le damos espacio extra arriba */
+        padding: 0 15px;
+    }
+
+    h1 {
+        font-size: 1.6rem; /* Achicamos un poco el título principal */
+    }
+
+    /* 2. Hacemos que el botón de "Mi Opinión" sea más chico y se adapte */
+    .btn-opinion {
+        top: 10px;
+        right: 10px;
+        padding: 7px 10px;
+        font-size: 13px;
+    }
+
+    /* 3. Apilamos el menú y la imagen uno arriba del otro */
+    .content {
+        flex-direction: column; 
+        align-items: center;
+        width: 95%; /* Usa más ancho de pantalla */
+        gap: 20px; /* Reducimos el espacio entre ellos */
+    }
+    
+    /* 4. Hacemos que las cajas ocupen todo el ancho disponible */
+    .menu-section, .description {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .description {
+        margin-bottom: 30px; /* Un respiro al final de la página */
+    }
+
+    .imagen-principal {
+        max-width: 250px; /* Achicamos un poco la imagen en celular */
+    }
+
+    /* 5. Ajuste para el texto de los trabajos (para que no se desborde) */
+    .trabajos li a {
+        font-size: 14px;
+        padding: 8px 10px;
+    }
+}
