@@ -1,0 +1,49 @@
+body{
+    background-color: #e8abab;
+    margin: 10px;
+}
+
+.Tarjetas{
+    margin: 10px;
+    border-color: antiquewhite;
+
+}
+
+.tarjeta-1{
+    background-color: #dff646;
+    border: 2px solid green;
+    margin: 2px;
+    padding: 15px;
+}
+
+.tarjeta-2{
+    background-color: #aa46f6;
+    border: 2px solid rgb(167, 189, 100);
+    margin: 2px;
+    padding: 15px;
+}
+
+.tarjeta-3{
+    background-color: #0eacdc;
+    border: 2px solid rgb(45, 11, 75);
+    margin: 2px;
+    padding: 15px;
+}
+
+/* ---BOTON VOLVER A INICIO--- */
+.boton-volver {
+    display: inline-block;
+    margin: 20px;
+    padding: 10px 20px;
+    background-color: #b2f5d6;
+    color: #333;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    border: 2px solid #8be0bc;
+    transition: background-color 0.3s;
+}
+
+.boton-volver:hover {
+    background-color: #8be0bc;
+}

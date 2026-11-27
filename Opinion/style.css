@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4e7e7; /* Tu fondo rosa */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.caja-opinion {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    border-top: 5px solid #cbf8f8; /* El detalle celeste */
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+}
+
+h2 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* Estilo para el texto que inyecta JS */
+#contenedor-texto {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #555;
+    text-align: justify;
+    margin-bottom: 30px;
+    font-family: 'Courier New', Courier, monospace; /* Para que combine con tu sección de descripción */
+}
+
+/* BOTON VOLVER A INICIO */
+.boton-volver {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #b2f5d6;
+    color: #333;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    border: 2px solid #8be0bc;
+    transition: background-color 0.3s;
+}
+
+.boton-volver:hover {
+    background-color: #8be0bc;
+}

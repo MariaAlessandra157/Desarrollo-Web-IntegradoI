@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif; /* Tipografía base */
+}
+
+body {
+    background-color: #fcfcfc; /* Fondo casi blanco */
+}
+
+/* --- BARRA SUPERIOR (Blanca) --- */
+.navbar-top {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between; /* Separa logo, menú y botones */
+    align-items: center;
+    padding: 15px 50px;
+    border-bottom: 1px solid #eee;
+}
+
+.logo img {
+    height: 100px; /* Ajustá según el tamaño de tu imagen */
+}
+
+.menu-principal {
+    display: flex;
+    gap: 30px;
+    margin-left: -100px; /* Truco para centrar un poco los links */
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+    font-weight: 600;
+    padding-bottom: 5px;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: #8a1bb6; /* Color morado al pasar el mouse */
+}
+
+/* La línea morada que aparece abajo cuando estás en esa sección */
+.nav-link.activo {
+    color: #8a1bb6;
+    border-bottom: 3px solid #8a1bb6;
+}
+
+.menu-derecha {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* --- BOTONES --- */
+.boton-morado {
+    background-color: #5e066b; /* Morado oscuro Naranja X */
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.boton-morado:hover {
+    background-color: #43034d;
+}
+
+.boton-borde {
+    border: 2px solid #5e066b;
+    color: #5e066b;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* --- BARRA INFERIOR (Lila clarito) --- */
+.navbar-bottom {
+    background-color: #f3e6f8; /* Lila muy suave */
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 15px;
+}
+
+.navbar-bottom a {
+    text-decoration: none;
+    color: #666;
+    font-weight: 500;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.navbar-bottom a:hover {
+    color: #5e066b;
+}
+
+/* --- CONTENIDO PRINCIPAL (Hero Section) --- */
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(to right, #ffffff 50%, #e0003c 50%); /* Mitad blanca, mitad roja */
+    min-height: 500px;
+    padding: 50px;
+}
+
+/* Para comercios cambiamos el color de fondo según tu captura */
+.hero-comercios {
+    background: linear-gradient(to right, #ffffff 50%, #e2e2e2 50%);
+}
+
+.hero-texto {
+    width: 50%;
+    padding-right: 50px;
+}
+
+.hero-texto h1 {
+    font-size: 40px;
+    color: #333;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-texto p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+.hero-imagen {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0,0,0,0.1); /* Solo para que veas el espacio */
+    border-radius: 20px;
+    height: 400px;
+}
+
+/* --- BOTÓN VOLVER AL HUB GENERAL --- */
+.volver {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.volver a {
+    background-color: #b2f5d6;
+    border: 2px solid rgb(198, 141, 249);
+    color: #333;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.volver a:hover {
+    background-color: rgb(198, 141, 249);
+    color: white;
+}
+
+/* ---BOTON VOLVER A INICIO--- */
+.boton-volver {
+    display: inline-block;
+    margin: 20px;
+    padding: 10px 20px;
+    background-color: #b2f5d6;
+    color: #333;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    border: 2px solid #8be0bc;
+    transition: background-color 0.3s;
+}
+
+.boton-volver:hover {
+    background-color: #8be0bc;
+}

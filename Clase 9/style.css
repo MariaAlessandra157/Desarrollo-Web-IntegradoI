@@ -1,0 +1,78 @@
+/* --- CONFIGURACIÓN GENERAL --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f4f8; /* Fondo celeste/gris suave */
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra todo */
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+
+/* --- TÍTULOS --- */
+h1, h2 {
+    font-size: 28px;
+    color: #1e3a8a; /* Azul oscuro */
+    margin-bottom: 30px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* --- ENLACES (Menú y botones "Atras") --- */
+a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #ffffff;
+    color: #1e3a8a;
+    padding: 12px 25px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 2px solid #cbd5e1;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+a:hover {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    border-color: #1e3a8a;
+    transform: translateY(-3px); 
+    box-shadow: 0 6px 12px rgba(30, 58, 138, 0.2);
+}
+
+/* --- CONTENEDOR DE PÁRRAFOS (Para los ejercicios) --- */
+/* Usamos la clase ".text" que pusiste en el Ejercicio1 */
+.text {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 800px;
+    width: 100%;
+    line-height: 1.6;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border-left: 5px solid #3b82f6; /* Barrita azul a la izquierda */
+    white-space: pre-line; /* ESTO ES CLAVE: Respeta los saltos de línea (Enter) del HTML */
+    margin-bottom: 20px;
+}
+
+/* --- BOTÓN VOLVER AL INICIO (El verde) --- */
+a.boton-volver {
+    background-color: #b2f5d6; 
+    color: #065f46;
+    border: 2px solid #34d399;
+    margin-top: 40px;
+}
+
+a.boton-volver:hover {
+    background-color: #34d399;
+    color: #ffffff;
+    border-color: #34d399;
+}

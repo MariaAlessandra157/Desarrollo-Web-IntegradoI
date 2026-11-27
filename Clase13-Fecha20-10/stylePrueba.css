@@ -1,0 +1,49 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.principal {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+    background: #f5f5f5;
+}
+
+.card {
+    width: 180px;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+    text-align: center;
+    font-family: Arial, sans-serif;
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card p {
+    margin: 6px 0;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* Nota aprobada */
+.aprobado {
+    color: #0a8a0a;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Nota desaprobada */
+.desaprobado {
+    color: #d00000;
+    font-weight: bold;
+    font-size: 18px;
+}

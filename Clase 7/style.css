@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: none;
+    text-decoration: none;
+}
+
+
+body{
+    background-color: black;
+}
+
+.centrado{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.centrado div{ 
+
+    width: 200px;
+    height: 200px;
+    font-size: 10px;
+    color: white;
+    background-color: rgb(255, 137, 156);
+}
+
+.Content-text:last-of-type {
+    background-color: #1e1e1e; /* Un gris muy oscuro, que resalta sobre el negro */
+    max-width: 800px;          
+    margin: 0 auto;            /* Centra la tarjeta horizontalmente */
+    padding: 40px;
+    border-radius: 12px;       
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); 
+    border-left: 6px solid #6c5ce7; /* Detalle violeta a la izquierda */
+}
+
+.Content-text:last-of-type h3 {
+    color: #ffffff;
+    font-size: 26px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #333; /* Línea divisoria adaptada al modo oscuro */
+}
+
+.Content-text:last-of-type p {
+    color: #b0b0b0;          /* Gris claro para el texto, no cansa la vista en fondo oscuro */
+    font-size: 16px;
+    line-height: 1.7;        
+    text-align: justify;     
+    white-space: pre-line;   /* ¡Esto mantiene tus saltos de línea del HTML! */
+}
+
+/* ---BOTON VOLVER A INICIO--- */
+.boton-volver {
+    position:fixed;
+    bottom: 20px; /* Distancia desde abajo */
+    right: 20px;  /* Distancia desde la derecha */
+    
+    padding: 10px 20px;
+    background-color: #b2f5d6;
+    color: #333;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    border: 2px solid #8be0bc;
+    transition: background-color 0.3s;
+}
+
+.boton-volver:hover {
+    background-color: #8be0bc;
+}
+
+
+@media(max-width: 768px){
+
+    .centrado div{
+        background-color: red;
+    }
+
+    .centrado{
+        flex-direction: column;
+    }
+
+     /* Adaptamos la tarjeta de apuntes para celulares */
+    .Content-text:last-of-type {
+        padding: 20px; /* Menos relleno en pantallas chicas */
+    }
+    
+    .Content-text:last-of-type h3 {
+        font-size: 22px; /* Título un poco más chico */
+    }
+
+}

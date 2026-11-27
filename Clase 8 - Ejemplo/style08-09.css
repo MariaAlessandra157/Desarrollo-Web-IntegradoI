@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-areas: 
+    "nada todo nada"
+    "nada todo nada"
+    "nada todo nada";
+    
+}
+
+.articulo{
+    background-color: yellow;
+    grid-area: todo;
+}
+
+.articulo-2{
+    background-color: green;
+    grid-area: nada;
+}
+
+/* ---BOTON VOLVER A INICIO--- */
+.boton-volver {
+    display: inline-block;
+    margin: 20px;
+    padding: 10px 20px;
+    background-color: #b2f5d6;
+    color: #333;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    border: 2px solid #8be0bc;
+    transition: background-color 0.3s;
+}
+
+.boton-volver:hover {
+    background-color: #8be0bc;
+}
+

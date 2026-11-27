@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Clase 1 - Etiquetas HTML</title>
+</head>
+<body>
+
+    <header>
+        <h1>Guía de Etiquetas HTML</h1>
+        <h2>Subtítulo de la Práctica</h2>
+    </header>
+
+    <main>
+        <section>
+            <h2>Encabezados y Párrafos</h2>
+            <p>La etiqueta <strong>&lt;h1&gt;</strong> se usa para el título principal (solo una vez por página). Las etiquetas <strong>&lt;h2&gt;</strong> a <strong>&lt;h6&gt;</strong> son para subtítulos de menor jerarquía.</p>
+            <h6>Este es un ejemplo de &lt;h6&gt; (subtítulo más chico)</h6>
+            <p>La etiqueta <strong>&lt;p&gt;</strong> sirve para escribir párrafos: Lorem ipsum dolor sit amet.</p>
+        </section>
+
+        <section>
+            <h2>Imágenes y Contenedores</h2>
+            <article>
+                <div>
+                    <img src="https://via.placeholder.com/150" alt="Imagen de ejemplo">
+                    <p>La etiqueta <strong>&lt;div&gt;</strong> agrupa contenido, y <strong>&lt;img&gt;</strong> inserta imágenes mediante el atributo <em>src</em>.</p>
+                </div>
+            </article>   
+        </section>
+
+        <section>
+            <h2>Menús Desplegables</h2>
+            <p>La etiqueta <strong>&lt;select&gt;</strong> y <strong>&lt;option&gt;</strong> permiten crear un menú desplegable donde el usuario elige una opción.</p>
+            <select name="menu" id="menu">
+                <option value="saludo">Hola</option>
+                <option value="despedida">Adios</option>
+                <option value="prueba">Esto es una prueba</option>
+            </select>
+        </section>
+
+        <nav> 
+            <h2>Navegación (&lt;nav&gt;)</h2>
+            <p>La etiqueta <strong>&lt;nav&gt;</strong> define una sección de navegación. Usa <strong>&lt;ul&gt;</strong> (lista desordenada) y <strong>&lt;li&gt;</strong> (elementos de la lista).</p>
+            <ul>
+                <li><a href="#">Hola Mundo</a></li>
+                <li><a href="#">Que Hacemos</a></li>
+                <li><a href="#">Quienes Somos</a></li>
+            </ul>
+        </nav>
+
+        <section>
+            <h2>Formularios</h2>
+            <p>La etiqueta <strong>&lt;form&gt;</strong> agrupa campos para enviar datos.</p>
+            <form action="#">
+                <label for="correo">Ingrese su correo:</label>
+                <input type="email" id="correo" placeholder="sanchezmariaalessandra@gmail.com">
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Esta página fue creada por Sánchez María Alessandra (@2026) - Es un pie de página.</p>
+    </footer>
+    
+    <div class="volver">
+        <a href="../index.html">⬅ Volver al Inicio</a>
+    </div>
+
+</body>
+</html>

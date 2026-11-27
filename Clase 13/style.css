@@ -1,0 +1,14 @@
+
+/* --- BOTÓN VOLVER AL INICIO (El verde) --- */
+a.boton-volver {
+    background-color: #b2f5d6; 
+    color: #065f46;
+    border: 2px solid #34d399;
+    margin-top: 40px;
+}
+
+a.boton-volver:hover {
+    background-color: #34d399;
+    color: #ffffff;
+    border-color: #34d399;
+}
